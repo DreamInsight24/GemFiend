@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "gemfiend",
+	"version": "${version}",
+	"name": "GemFiend",
+	"description": "Gem-powered gear. Currently adds one item: the Amethyst Sword - diamond sword damage, golden sword durability.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/gemfiend/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.gemfiend.GemFiend"
+		],
+		"client": [
+			"com.example.gemfiend.client.GemFiendClient"
+		]
+	},
+	"mixins": [
+		"gemfiend.mixins.json",
+		{
+			"config": "gemfiend.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
