@@ -3,7 +3,7 @@
   "category": "equipment",
   "key": {
     "#": "minecraft:stick",
-    "X": "#gemfiend:amethyst_tool_materials"
+    "X": "#gemfiend:premium_amethyst_tool_materials"
   },
   "pattern": [
     "X",

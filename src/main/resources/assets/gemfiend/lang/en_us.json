@@ -1,4 +1,7 @@
 {
   "item.gemfiend.amethyst_sword": "Amethyst Sword",
-  "tag.item.gemfiend.amethyst_tool_materials": "Amethyst Tool Materials"
+  "item.gemfiend.premium_amethyst": "Premium Amethyst",
+  "tag.item.gemfiend.amethyst_tool_materials": "Amethyst Tool Materials",
+  "tag.item.gemfiend.premium_amethyst_tool_materials": "Amethyst Tool Materials",
+  "itemGroup.gemfiend.main": "GemFiend"
 }

@@ -1,5 +1,7 @@
 package com.example.gemfiend;
 
+import com.example.gemfiend.items.GemFiendItems;
+
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -8,25 +10,18 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public class GemFiend implements ModInitializer {
-	public static final String MOD_ID = "gemfiend";
 
-	// This logger is used to write text to the console and the log file.
-	// It is considered best practice to use your mod id as the logger's name.
-	// That way, it's clear which mod wrote info, warnings, and errors.
-	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+    public static final String MOD_ID = "gemfiend";
+    public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
-	@Override
-	public void onInitialize() {
-		// This code runs as soon as Minecraft is in a mod-load-ready state.
-		// However, some things (like resources) may still be uninitialized.
-		// Proceed with mild caution.
+    @Override
+    public void onInitialize() {
+        GemFiendItems.initialize();
+        GemFiendTab.initialize();
+        LOGGER.info("GemFiend has been initialized!");
+    }
 
-		ModItems.initialize();
-
-		LOGGER.info("GemFiend loaded - amethyst sword registered");
-	}
-
-	public static Identifier id(String path) {
-		return Identifier.fromNamespaceAndPath(MOD_ID, path);
-	}
+    public static Identifier id(String path) {
+        return Identifier.fromNamespaceAndPath(MOD_ID, path);
+    }
 }

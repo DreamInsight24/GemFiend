@@ -1,4 +1,7 @@
 {
   "item.gemfiend.amethyst_sword": "紫水晶剑",
-  "tag.item.gemfiend.amethyst_tool_materials": "紫水晶工具材料"
+  "item.gemfiend.premium_amethyst": "优质紫水晶",
+  "tag.item.gemfiend.amethyst_tool_materials": "紫水晶工具材料",
+  "tag.item.gemfiend.premium_amethyst_tool_materials": "紫水晶工具材料",
+  "itemGroup.gemfiend.main": "宁为玉全"
 }
