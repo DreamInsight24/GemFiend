@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "EEE",
+    "D D"
+  ],
+  "key": {
+    "A": "minecraft:diamond",
+    "B": "minecraft:amethyst_shard",
+    "C": "minecraft:iron_ingot",
+    "E": "#minecraft:wooden_slabs",
+    "D": "#minecraft:wooden_fences"
+  },
+  "result": {
+    "id": "gemfiend:gem_bench"
+  }
+}

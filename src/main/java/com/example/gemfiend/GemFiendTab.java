@@ -1,5 +1,6 @@
 package com.example.gemfiend;
 
+import com.example.gemfiend.blocks.GemFiendBlocks;
 import com.example.gemfiend.items.GemFiendItems;
 
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
@@ -11,12 +12,11 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 
 /**
  * 创造模式里 GemFiend 的专属页签（gemfiend:main）。
  */
-public final class  GemFiendTab {
+public final class GemFiendTab {
 
     private GemFiendTab() {}
 
@@ -33,6 +33,7 @@ public final class  GemFiendTab {
                             // 模组物品
                             output.accept(GemFiendItems.AMETHYST_SWORD);
                             output.accept(GemFiendItems.PREMIUM_AMETHYST);
+                            output.accept(GemFiendBlocks.GEM_BENCH_ITEM);
                         })
                         .build());
     }

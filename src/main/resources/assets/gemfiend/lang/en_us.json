@@ -3,5 +3,6 @@
   "item.gemfiend.premium_amethyst": "Premium Amethyst",
   "tag.item.gemfiend.amethyst_tool_materials": "Amethyst Tool Materials",
   "tag.item.gemfiend.premium_amethyst_tool_materials": "Amethyst Tool Materials",
-  "itemGroup.gemfiend.main": "GemFiend"
+  "itemGroup.gemfiend.main": "GemFiend",
+  "block.gemfiend.gem_bench": "Gem Bench"
 }

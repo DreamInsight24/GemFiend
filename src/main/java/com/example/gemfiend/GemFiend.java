@@ -1,5 +1,6 @@
 package com.example.gemfiend;
 
+import com.example.gemfiend.blocks.GemFiendBlocks;
 import com.example.gemfiend.items.GemFiendItems;
 
 import net.fabricmc.api.ModInitializer;
@@ -17,6 +18,7 @@ public class GemFiend implements ModInitializer {
     @Override
     public void onInitialize() {
         GemFiendItems.initialize();
+        GemFiendBlocks.initialize();
         GemFiendTab.initialize();
         LOGGER.info("GemFiend has been initialized!");
     }
