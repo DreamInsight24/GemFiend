@@ -3,7 +3,7 @@
 	"id": "gemfiend",
 	"version": "${version}",
 	"name": "GemFiend",
-	"description": "Gem-powered gear. Currently adds one item: the Amethyst Sword - diamond sword damage, golden sword durability.",
+	"description": "Gem-powered gear.",
 	"authors": [
 		"Me!"
 	],
@@ -16,10 +16,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.gemfiend.GemFiend"
+          "io.github.dreaminsight24.gemfiend.GemFiend"
 		],
 		"client": [
-			"com.example.gemfiend.client.GemFiendClient"
+          "io.github.dreaminsight24.gemfiend.client.GemFiendClient"
 		]
 	},
 	"mixins": [

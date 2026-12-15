@@ -1,10 +1,10 @@
-package com.example.gemfiend.blocks;
+package io.github.dreaminsight24.gemfiend.blocks;
 
 import java.util.function.Function;
 
-import com.example.gemfiend.GemFiend;
-import com.example.gemfiend.blocks.bench.GemBenchBlock;
-import com.example.gemfiend.items.GemFiendItems;
+import io.github.dreaminsight24.gemfiend.GemFiend;
+import io.github.dreaminsight24.gemfiend.blocks.bench.GemBenchBlock;
+import io.github.dreaminsight24.gemfiend.items.GemFiendItems;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;

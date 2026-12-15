@@ -1,7 +1,7 @@
-package com.example.gemfiend;
+package io.github.dreaminsight24.gemfiend;
 
-import com.example.gemfiend.blocks.GemFiendBlocks;
-import com.example.gemfiend.items.GemFiendItems;
+import io.github.dreaminsight24.gemfiend.blocks.GemFiendBlocks;
+import io.github.dreaminsight24.gemfiend.items.GemFiendItems;
 
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 
@@ -27,7 +27,6 @@ public final class GemFiendTab {
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, GEMFIEND_TAB,
                 FabricCreativeModeTab.builder()
                         .title(Component.translatable("itemGroup.gemfiend.main"))
-                        // 页签图标
                         .icon(() -> new ItemStack(GemFiendItems.PREMIUM_AMETHYST))
                         .displayItems((parameters, output) -> {
                             // 模组物品

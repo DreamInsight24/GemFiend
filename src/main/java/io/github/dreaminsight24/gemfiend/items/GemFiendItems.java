@@ -1,11 +1,12 @@
-package com.example.gemfiend.items;
+package io.github.dreaminsight24.gemfiend.items;
 
 import java.util.function.Function;
 
-import com.example.gemfiend.GemFiend;
-import com.example.gemfiend.items.amethyst.AmethystSword;
+import io.github.dreaminsight24.gemfiend.GemFiend;
+import io.github.dreaminsight24.gemfiend.items.amethyst.AmethystSword;
 
-import com.example.gemfiend.items.amethyst.PremiumAmethyst;
+import io.github.dreaminsight24.gemfiend.items.amethyst.ChargedAmethyst;
+import io.github.dreaminsight24.gemfiend.items.amethyst.PremiumAmethyst;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -18,6 +19,7 @@ public final class GemFiendItems {
 
     public static final Item AMETHYST_SWORD = register("amethyst_sword", AmethystSword::create);
     public static final Item PREMIUM_AMETHYST = register("premium_amethyst", PremiumAmethyst::create);
+    public static final Item CHARGED_AMETHYST = register("charged_amethyst", ChargedAmethyst::create);
 
     public static <T extends Item> T register(String name, Function<Item.Properties, T> factory) {
         ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, GemFiend.id(name));

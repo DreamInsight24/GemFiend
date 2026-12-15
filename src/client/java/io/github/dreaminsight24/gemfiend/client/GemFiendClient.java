@@ -1,4 +1,4 @@
-package com.example.gemfiend.client;
+package io.github.dreaminsight24.gemfiend.client;
 
 import net.fabricmc.api.ClientModInitializer;
 

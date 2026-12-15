@@ -1,7 +1,7 @@
-package com.example.gemfiend;
+package io.github.dreaminsight24.gemfiend;
 
-import com.example.gemfiend.blocks.GemFiendBlocks;
-import com.example.gemfiend.items.GemFiendItems;
+import io.github.dreaminsight24.gemfiend.blocks.GemFiendBlocks;
+import io.github.dreaminsight24.gemfiend.items.GemFiendItems;
 
 import net.fabricmc.api.ModInitializer;
 

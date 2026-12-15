@@ -1,4 +1,4 @@
-package com.example.gemfiend.blocks.bench;
+package io.github.dreaminsight24.gemfiend.blocks.bench;
 
 import com.mojang.serialization.MapCodec;
 
@@ -26,8 +26,6 @@ public class GemBenchBlock extends HorizontalDirectionalBlock {
             {13, 0, 11, 15, 12, 13}
     };
 
-    // 模型按原版约定导出（正面=北面），所以朝向和 y 旋转直接对应：北 0°、东 90°、南 180°、西 270°
-    // （和 blockstates/gem_bench.json 里的值保持一致）
     private static final VoxelShape SHAPE_NORTH = buildShape(0);
     private static final VoxelShape SHAPE_WEST = buildShape(90);
     private static final VoxelShape SHAPE_SOUTH = buildShape(180);

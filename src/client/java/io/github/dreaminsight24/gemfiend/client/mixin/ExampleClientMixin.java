@@ -1,4 +1,4 @@
-package com.example.gemfiend.client.mixin;
+package io.github.dreaminsight24.gemfiend.client.mixin;
 
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;

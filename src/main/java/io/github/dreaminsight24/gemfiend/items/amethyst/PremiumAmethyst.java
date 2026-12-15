@@ -1,6 +1,6 @@
-package com.example.gemfiend.items.amethyst;
+package io.github.dreaminsight24.gemfiend.items.amethyst;
 
-import com.example.gemfiend.GemFiend;
+import io.github.dreaminsight24.gemfiend.GemFiend;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.TagKey;
